@@ -1,0 +1,59 @@
+{
+ "session": "C:\\Users\\dmsgm\\OneDrive\\바탕 화면\\ax-team\\블로그-자동화\\S블로그\\sessions\\20261208-214634",
+ "latest": "C:\\Users\\dmsgm\\OneDrive\\바탕 화면\\ax-team\\블로그-자동화\\S블로그\\sessions\\20261208-214634\\kw\\latest.json",
+ "exit": 0,
+ "scored": "C:\\Users\\dmsgm\\OneDrive\\바탕 화면\\ax-team\\블로그-자동화\\S블로그\\sessions\\20261208-214634\\kw\\scored.json",
+ "rule": "🔴 상위 10개 중 7+ 최근 30일 글 & 8+ 제목 정면 · 🟢 상위 글 중간 나이 90일+ 또는 180일+ 글 5개+ (최신 판 없음) · 상위 글을 못 본 키워드는 참고용(supply)",
+ "green": 0,
+ "checked_serp": 1,
+ "top": [
+  {
+   "label": "🔴",
+   "kw": "포멜리",
+   "vol": 570,
+   "trend4w": 200.7,
+   "news_7d": 2,
+   "blog_30d": 19,
+   "competition": "높음",
+   "supply": "낮음",
+   "note": "상위 10개 중 8개가 최근 30일 글 · 9개가 키워드를 제목에 정면으로 씀 (이미 올해 판이 많음)",
+   "serp": {
+    "title_match": 9,
+    "median_age_days": 0,
+    "recent_30d": 8,
+    "old_180d": 0,
+    "titles": [
+     "구글 포멜리 영상 만들기, 강의 사진 몇 장으로 홍보 영상 제작하는 ....",
+     "사람들은 구글 포멜리를 어떻게 쓸까｜1인 사업가·직장인·대학생·....",
+     "구글 포멜리(Pomelli) 사용법｜카페 사진으로 홍보 영상 만드는 3가지 ....",
+     "농식품 홍보 이미지 1분 완성!  구글 '포멜리(Pomelli)' 실전 활용법",
+     "구글 포멜리 사용법, 홈페이지 주소로 무료 마케팅 이미지 만들기"
+    ]
+   }
+  },
+  {
+   "label": "🔴",
+   "kw": "AI제품영상",
+   "vol": 10,
+   "trend4w": null,
+   "news_7d": 700,
+   "blog_30d": 3000,
+   "competition": "높음",
+   "supply": null,
+   "note": null
+  },
+  {
+   "label": "🔴",
+   "kw": "AI홍보영상만들기",
+   "vol": 20,
+   "trend4w": null,
+   "news_7d": 26,
+   "blog_30d": 3000,
+   "competition": "높음",
+   "supply": null,
+   "note": null
+  }
+ ],
+ "note_few": "연관 키워드가 3개뿐입니다 (새 단어는 네이버 키워드 도구가 연관어를 거의 주지 않음). 넓은 씨앗(예: 챗GPT 활용 · AI 업무 자동화 · 지원금 신청)을 더해 다시 돌리세요",
+ "note": "🟢 선점 후보가 3개 미만입니다. 씨앗을 넓혀(연관 · 다른 각도) 한 번만 더 keywords 를 돌리세요"
+}
