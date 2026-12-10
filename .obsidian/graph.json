@@ -5,8 +5,37 @@
   "showAttachments": false,
   "hideUnresolved": false,
   "showOrphans": true,
-  "collapse-color-groups": true,
-  "colorGroups": [],
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "path:wiki/주제찾기",
+      "color": {
+        "a": 1,
+        "rgb": 14711359
+      }
+    },
+    {
+      "query": "path:wiki/후킹유형",
+      "color": {
+        "a": 1,
+        "rgb": 4164320
+      }
+    },
+    {
+      "query": "path:wiki/블로그기획",
+      "color": {
+        "a": 1,
+        "rgb": 4173676
+      }
+    },
+    {
+      "query": "path:wiki/공통",
+      "color": {
+        "a": 1,
+        "rgb": 10186705
+      }
+    }
+  ],
   "collapse-display": true,
   "showArrow": false,
   "textFadeMultiplier": 0,

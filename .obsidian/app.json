@@ -1,3 +1,8 @@
 {
-  "alwaysUpdateLinks": true
+  "alwaysUpdateLinks": true,
+  "userIgnoreFilters": [
+    "wiki/_연습/",
+    "_틀/",
+    "_이전판/"
+  ]
 }
